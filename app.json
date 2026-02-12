@@ -16,6 +16,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.gerardo.burgerhouse",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -25,6 +26,25 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.gerardo.burgerhouse"
+        }
+      ]
+    ],
+    "extra": {
+      "SUPABASE_URL": "https://zwkqscutxvelqwwbexnt.supabase.co",
+      "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp3a3FzY3V0eHZlbHF3d2JleG50Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA2OTk3NzgsImV4cCI6MjA4NjI3NTc3OH0.93tBk9t7af6aXCW64dKsfv-S4Yi8ohtAswwQsgaVycc",
+      "STRIPE_PUBLISHABLE_KEY": "pk_test_51OwVl9P8T5Koi4ttL0Q6cAcGP4tgVWF05teEahPLvMI8wOEFkFsrjGCPJSqw92ct6eGqpLIkhBi5yssMA3U288Ez002DdKq2pq",
+      "MERCHANT_COUNTRY": "MX",
+      "router": {},
+      "eas": {
+        "projectId": "2041ea86-d5dc-46c0-8d5b-4ba355013377"
+      }
     }
   }
 }
